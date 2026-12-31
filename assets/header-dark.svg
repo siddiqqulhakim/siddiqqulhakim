@@ -1,0 +1,184 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammad Ilham Siddiqqulhakim — Data Governance &amp; Data Platform Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0C1324"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </linearGradient>
+    <linearGradient id="accent-text" x1="56" y1="135" x2="420" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="border-glow" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="gov-card-border" x1="1036" y1="118" x2="1138" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.85"/>
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 55) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(810 275) rotate(25) scale(280 180)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+    <clipPath id="clip-canvas">
+      <rect x="1" y="1" width="1198" height="318" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .flow-cyan {
+        stroke: #38BDF8;
+        stroke-width: 1.8;
+        stroke-dasharray: 6 10;
+        animation: flow 2.4s linear infinite;
+      }
+      .flow-indigo {
+        stroke: #818CF8;
+        stroke-width: 1.8;
+        stroke-dasharray: 6 10;
+        animation: flow 2.8s linear infinite;
+      }
+      .flow-emerald {
+        stroke: #34D399;
+        stroke-width: 2;
+        stroke-dasharray: 6 10;
+        animation: flow 2.1s linear infinite;
+      }
+      .pulse-dot {
+        animation: pulse 2.4s ease-in-out infinite;
+        transform-origin: center;
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 32; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-canvas)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid-dark)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-indigo)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-cyan)"/>
+
+    <!-- Subtle top highlight line -->
+    <line x1="48" y1="1.5" x2="360" y2="1.5" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2"/>
+
+    <!-- LEFT SECTION: Identity & Positioning -->
+    <!-- Eyebrow Pill -->
+    <rect x="56" y="38" width="332" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="74" cy="52" r="4" fill="#34D399" class="pulse-dot"/>
+    <text x="88" y="56" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="1.5" class="mono">DATA GOVERNANCE · DATA PLATFORM</text>
+
+    <!-- Display Name -->
+    <text x="56" y="118" fill="#F8FAFC" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Muhammad Ilham</text>
+    <text x="56" y="162" fill="url(#accent-text)" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Siddiqqulhakim</text>
+
+    <!-- Tagline -->
+    <text x="56" y="204" fill="#CBD5E1" font-size="15.5" font-weight="400" class="sans">Architecting governed, cloud-native data platforms —</text>
+    <text x="56" y="227" fill="#94A3B8" font-size="15.5" font-weight="400" class="sans">from scalable pipelines to metadata lineage &amp; data quality.</text>
+
+    <!-- Core Capability Pills -->
+    <g class="mono" font-size="11.5" font-weight="500">
+      <rect x="56" y="254" width="90" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="101" y="272" text-anchor="middle" fill="#7DD3FC">Snowflake</text>
+
+      <rect x="156" y="254" width="80" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
+      <text x="196" y="272" text-anchor="middle" fill="#A5B4FC">DataHub</text>
+
+      <rect x="246" y="254" width="52" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="272" y="272" text-anchor="middle" fill="#7DD3FC">dbt</text>
+
+      <rect x="308" y="254" width="96" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
+      <text x="356" y="272" text-anchor="middle" fill="#A5B4FC">Kubernetes</text>
+
+      <rect x="414" y="254" width="102" height="28" rx="7" fill="#0F2323" stroke="#18473D" stroke-width="1"/>
+      <text x="465" y="272" text-anchor="middle" fill="#6EE7B7">Go · Python</text>
+    </g>
+
+    <!-- RIGHT SECTION: Enterprise Data Lineage & Governance Graph -->
+    <rect x="720" y="34" width="434" height="252" rx="14" fill="#0A1120" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- Window Bar -->
+    <circle cx="742" cy="54" r="4" fill="#334155"/>
+    <circle cx="756" cy="54" r="4" fill="#334155"/>
+    <circle cx="770" cy="54" r="4" fill="#334155"/>
+    <text x="788" y="58" fill="#64748B" font-size="11" class="mono">lineage://enterprise-data-platform</text>
+    <line x1="720" y1="72" x2="1154" y2="72" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Base Connectors (static subtle lines) -->
+    <path d="M 848 108 C 872 108, 870 132, 892 132" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path d="M 848 160 C 872 160, 870 138, 892 138" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path d="M 848 160 C 872 160, 870 192, 892 192" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path d="M 848 212 C 872 212, 870 198, 892 198" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path d="M 998 135 C 1018 135, 1016 152, 1036 152" stroke="#1E293B" stroke-width="2" fill="none"/>
+    <path d="M 998 195 C 1018 195, 1016 176, 1036 176" stroke="#1E293B" stroke-width="2" fill="none"/>
+
+    <!-- Animated Data Flow Streams -->
+    <path d="M 848 108 C 872 108, 870 132, 892 132" class="flow-cyan" fill="none"/>
+    <path d="M 848 160 C 872 160, 870 138, 892 138" class="flow-indigo" fill="none"/>
+    <path d="M 848 160 C 872 160, 870 192, 892 192" class="flow-indigo" fill="none"/>
+    <path d="M 848 212 C 872 212, 870 198, 892 198" class="flow-cyan" fill="none"/>
+    <path d="M 998 135 C 1018 135, 1016 152, 1036 152" class="flow-emerald" fill="none"/>
+    <path d="M 998 195 C 1018 195, 1016 176, 1036 176" class="flow-emerald" fill="none"/>
+
+    <!-- Column 1: Sources -->
+    <g>
+      <rect x="740" y="90" width="108" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="754" cy="108" r="3.5" fill="#38BDF8"/>
+      <text x="765" y="112" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Snowflake</text>
+
+      <rect x="740" y="142" width="108" height="36" rx="8" fill="#0F172A" stroke="#2B2F63" stroke-width="1"/>
+      <circle cx="754" cy="160" r="3.5" fill="#818CF8"/>
+      <text x="765" y="164" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">Spark·Flow</text>
+
+      <rect x="740" y="194" width="108" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="754" cy="212" r="3.5" fill="#38BDF8"/>
+      <text x="765" y="216" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">GCP · AWS</text>
+    </g>
+
+    <!-- Column 2: Transform & DQ -->
+    <g>
+      <rect x="892" y="112" width="106" height="46" rx="8" fill="#111C33" stroke="#334155" stroke-width="1"/>
+      <text x="904" y="131" fill="#F8FAFC" font-size="11" font-weight="600" class="mono">dbt Models</text>
+      <text x="904" y="147" fill="#64748B" font-size="9.5" class="mono">Bronze → Gold</text>
+
+      <rect x="892" y="172" width="106" height="46" rx="8" fill="#111C33" stroke="#18473D" stroke-width="1"/>
+      <circle cx="905" cy="187" r="3" fill="#34D399"/>
+      <text x="914" y="191" fill="#F8FAFC" font-size="11" font-weight="600" class="mono">DQ Engine</text>
+      <text x="904" y="207" fill="#6EE7B7" font-size="9.5" class="mono">Validated ✓</text>
+    </g>
+
+    <!-- Column 3: Governed Metadata Catalog -->
+    <g>
+      <rect x="1036" y="118" width="100" height="90" rx="10" fill="#0F1D32" stroke="url(#gov-card-border)" stroke-width="1.4"/>
+      <circle cx="1086" cy="138" r="5" fill="#34D399" class="pulse-dot"/>
+      <text x="1086" y="160" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700" class="mono">Catalog</text>
+      <text x="1086" y="176" text-anchor="middle" fill="#94A3B8" font-size="9.5" class="mono">Lineage · PII</text>
+      <text x="1086" y="193" text-anchor="middle" fill="#38BDF8" font-size="9" font-weight="600" class="mono">GOVERNED</text>
+    </g>
+
+    <!-- Bottom Telemetry Strip -->
+    <line x1="720" y1="248" x2="1154" y2="248" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="740" cy="267" r="3.5" fill="#34D399" class="pulse-dot"/>
+    <text x="751" y="271" fill="#94A3B8" font-size="10.5" class="mono">Metadata Synced  ·  Col-Level Lineage  ·  K8s / Argo CD</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" stroke="url(#border-glow)" stroke-width="1.2" fill="none"/>
+</svg>
