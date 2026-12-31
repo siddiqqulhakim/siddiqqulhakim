@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Muhammad Ilham Siddiqqulhakim — Software, Data, Platform, Governance & Analytics" src="./assets/header-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=3">
+    <img alt="Muhammad Ilham Siddiqqulhakim — Software, Data, Platform, Governance & Analytics" src="./assets/header-dark.svg?v=3" width="100%">
   </picture>
 </div>
 
@@ -38,9 +38,9 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
-    <img alt="End-to-End Engineering Spectrum: Software, Data Engineering, Platform, Governance & Analytics" src="./assets/pipeline-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg?v=3">
+    <img alt="End-to-End Engineering Spectrum: Software, Data Engineering, Platform, Governance & Analytics" src="./assets/pipeline-dark.svg?v=3" width="100%">
   </picture>
 </div>
 
