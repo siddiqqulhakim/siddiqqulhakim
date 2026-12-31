@@ -82,11 +82,11 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/siddiqqulhakim/dbt-dq-framework">
+      <a href="https://github.com/siddiqqulhakim/grocery-recommendation">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dq-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-dq-light.svg">
-          <img alt="dbt DQ Framework" src="./assets/card-dq-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-grocery-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-grocery-light.svg">
+          <img alt="Grocery Recommendation" src="./assets/card-grocery-dark.svg" width="100%">
         </picture>
       </a>
     </td>
