@@ -50,7 +50,7 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 | :--- | :--- |
 | **Data Governance & Metadata** | Enterprise Data Catalogs (**DataHub**, **OpenMetadata**, **LensaData**), automated metadata ingestion, table & column lineage, PII/masking policies, business glossaries, and Data Quality frameworks. |
 | **Data Engineering & Platforms** | Lakehouse & Warehouse pipelines on **Snowflake** and **GCP BigQuery** orchestrated with **Airflow**, **dbt**, **Apache Spark**, **Kafka/Flink**, and **Airbyte**, deployed on **Kubernetes**, **Helm**, **Argo CD**, and **Grafana**. |
-| **Data Analytics & BI** | Executive dashboards, self-service reporting, and analytical datamarts with **Power BI**, **Apache Superset**, **Looker Studio**, **Streamlit**, and advanced SQL/Python analysis. |
+| **Data Analytics & BI** | Executive dashboards, self-service reporting, and analytical datamarts with **Tableau**, **Power BI**, **Looker**, **Apache Superset**, **Streamlit**, and advanced SQL/Python analysis. |
 | **Software Engineering & Automation** | Production web apps, APIs, internal tools, and workflow automation built with **Go**, **Python (FastAPI)**, **Laravel/PHP**, **React/TypeScript**, **PostgreSQL/MySQL/Redis**, **Hasura**, and **GitHub Actions CI/CD**. |
 
 <div align="center">
@@ -164,9 +164,11 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0F172A?style=flat-square&logo=githubactions&logoColor=60A5FA)
 ![Grafana](https://img.shields.io/badge/Grafana-0F172A?style=flat-square&logo=grafana&logoColor=FB923C)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=60A5FA)
-![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=F87171)
-![Apache Superset](https://img.shields.io/badge/Apache%20Superset-0F172A?style=flat-square&logo=apachesuperset&logoColor=38BDF8)
+![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=flat-square&labelColor=1E293B)
 ![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&labelColor=1E293B)
+![Looker](https://img.shields.io/badge/Looker-0F172A?style=flat-square&logo=looker&logoColor=60A5FA)
+![Apache Superset](https://img.shields.io/badge/Apache%20Superset-0F172A?style=flat-square&logo=apachesuperset&logoColor=38BDF8)
+![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=F87171)
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt=""/>

@@ -80,7 +80,7 @@
       <rect x="974" y="20" width="44" height="2.5" rx="1" fill="#D97706"/>
       <circle cx="982" cy="42" r="3.5" fill="#D97706" class="pulse"/>
       <text x="993" y="45.5" fill="#D97706" font-size="10" font-weight="700" letter-spacing="0.9" class="mono">05 · ANALYTICS</text>
-      <text x="976" y="71" fill="#0F172A" font-size="15" font-weight="700" class="sans">BI &amp; Insights</text>
-      <text x="976" y="94" fill="#475569" font-size="11" class="mono">Power BI · Superset</text>
+      <text x="976" y="69" fill="#0F172A" font-size="15" font-weight="700" class="sans">BI &amp; Insights</text>
+      <text x="976" y="89" fill="#475569" font-size="10.2" class="mono">Tableau · Power BI</text><text x="976" y="103" fill="#64748B" font-size="10.2" class="mono">Looker · Superset</text>
     </g>
 </svg>

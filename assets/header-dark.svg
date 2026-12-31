@@ -104,24 +104,27 @@
     <text x="56" y="236" fill="#94A3B8" font-size="14.5" font-weight="400" class="sans">Building end-to-end apps, scalable pipelines, BI analytics &amp; governed data.</text>
 
     <!-- Core Capability Pills -->
-    <g class="mono" font-size="11.5" font-weight="600">
-      <rect x="56" y="264" width="86" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
-      <text x="99" y="282" text-anchor="middle" fill="#7DD3FC">Snowflake</text>
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="56" y="264" width="84" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="98" y="282" text-anchor="middle" fill="#7DD3FC">Snowflake</text>
 
-      <rect x="150" y="264" width="76" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
-      <text x="188" y="282" text-anchor="middle" fill="#A5B4FC">DataHub</text>
+      <rect x="147" y="264" width="74" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
+      <text x="184" y="282" text-anchor="middle" fill="#A5B4FC">DataHub</text>
 
-      <rect x="234" y="264" width="46" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
-      <text x="257" y="282" text-anchor="middle" fill="#7DD3FC">dbt</text>
+      <rect x="228" y="264" width="44" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="250" y="282" text-anchor="middle" fill="#7DD3FC">dbt</text>
 
-      <rect x="288" y="264" width="92" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
-      <text x="334" y="282" text-anchor="middle" fill="#A5B4FC">Kubernetes</text>
+      <rect x="279" y="264" width="88" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
+      <text x="323" y="282" text-anchor="middle" fill="#A5B4FC">Kubernetes</text>
 
-      <rect x="388" y="264" width="78" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
-      <text x="427" y="282" text-anchor="middle" fill="#7DD3FC">Power BI</text>
+      <rect x="374" y="264" width="74" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="411" y="282" text-anchor="middle" fill="#7DD3FC">Tableau</text>
 
-      <rect x="474" y="264" width="96" height="28" rx="7" fill="#0F2323" stroke="#18473D" stroke-width="1"/>
-      <text x="522" y="282" text-anchor="middle" fill="#6EE7B7">Go · Python</text>
+      <rect x="455" y="264" width="76" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="493" y="282" text-anchor="middle" fill="#7DD3FC">Power BI</text>
+
+      <rect x="538" y="264" width="92" height="28" rx="7" fill="#0F2323" stroke="#18473D" stroke-width="1"/>
+      <text x="584" y="282" text-anchor="middle" fill="#6EE7B7">Go · Python</text>
     </g>
 
     <!-- RIGHT SECTION: Animated Data Lineage & Governance Graph -->
