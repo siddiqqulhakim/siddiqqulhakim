@@ -16,16 +16,19 @@
     <img src="https://img.shields.io/badge/Email-siddiqqulhakim%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E293B" alt="Email"/>
   </a>
   <img src="https://img.shields.io/badge/Location-Indonesia-0F172A?style=for-the-badge&labelColor=1E293B" alt="Location"/>
-  <img src="https://img.shields.io/badge/Role-Data%20Governance%20Engineer-0F172A?style=for-the-badge&labelColor=059669" alt="Role"/>
 </div>
+
+<p align="center">
+  <strong>Software Engineer</strong> · <strong>Data Engineer</strong> · <strong>Data Platform Engineer</strong> · <strong>Data Governance Engineer</strong> · <strong>Data Analyst</strong>
+</p>
 
 <br/>
 
 ### About
 
-I design and operate **governed, cloud-native data platforms** — connecting scalable ingestion and transformation pipelines with enterprise metadata catalogs, column-level lineage, and automated data quality.
+I work across the full lifecycle of **software and data** — building scalable web applications and automation tools, engineering cloud-native data platforms and ELT pipelines, turning raw datasets into executive BI insights, and enforcing enterprise data governance, lineage, and quality.
 
-Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Tenggara (AMMAN)**, spearheading enterprise **DataHub** architecture, **Snowflake** data quality optimization, and automated metadata pipelines across AWS & Azure. Previously engineered Kubernetes-native data platforms at **PT Bank Raya Indonesia** and end-to-end data & web systems at **PT LAPI Divusi**.
+Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Tenggara (AMMAN)** (enterprise DataHub, Snowflake DQ optimization, AWS/Azure metadata pipelines). Previously engineered Kubernetes-native data platforms at **PT Bank Raya Indonesia**, end-to-end data & software systems at **PT LAPI Divusi**, and data analytics, database, and automation solutions at **Geekhunter** & independent consulting.
 
 <br/>
 
@@ -33,9 +36,10 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 
 | Domain | What I Architect & Deliver |
 | :--- | :--- |
-| **Data Governance & Metadata** | Enterprise Data Catalogs (DataHub, OpenMetadata, LensaData), automated metadata ingestion, table & column lineage, PII/masking policies, business glossaries, and Data Quality frameworks. |
-| **Modern Data Platforms & ELT** | End-to-end Lakehouse & Warehouse architectures on **Snowflake** and **GCP BigQuery**, orchestrated with **Airflow**, **dbt**, **Apache Spark**, **Kafka/Flink**, and **Airbyte**. |
-| **Cloud-Native Infra & Automation** | Production deployments on **Kubernetes**, **Helm Charts**, and **Argo CD** with **Grafana** observability, **GitHub Actions** CI/CD, **Streamlit** internal tools, and backend services in **Go & Python**. |
+| **Data Governance & Metadata** | Enterprise Data Catalogs (**DataHub**, **OpenMetadata**, **LensaData**), automated metadata ingestion, table & column lineage, PII/masking policies, business glossaries, and Data Quality frameworks. |
+| **Data Engineering & Platforms** | Lakehouse & Warehouse pipelines on **Snowflake** and **GCP BigQuery** orchestrated with **Airflow**, **dbt**, **Apache Spark**, **Kafka/Flink**, and **Airbyte**, deployed on **Kubernetes**, **Helm**, **Argo CD**, and **Grafana**. |
+| **Data Analytics & BI** | Executive dashboards, self-service reporting, and analytical datamarts with **Power BI**, **Apache Superset**, **Looker Studio**, **Streamlit**, and advanced SQL/Python analysis. |
+| **Software Engineering & Automation** | Production web apps, APIs, internal tools, and workflow automation built with **Go**, **Python (FastAPI)**, **Laravel/PHP**, **React/TypeScript**, **PostgreSQL/MySQL/Redis**, **Hasura**, and **GitHub Actions CI/CD**. |
 
 <br/>
 
@@ -168,5 +172,5 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 <br/>
 
 <div align="center">
-  <sub>Open to collaborating on open-source Data Governance, Metadata Engineering, and Cloud-Native Data Platform projects.</sub>
+  <sub>Open to collaborating on Software Engineering, Data Engineering, Data Platform, Data Governance, and Analytics projects.</sub>
 </div>

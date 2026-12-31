@@ -81,34 +81,37 @@
 
     <!-- LEFT SECTION: Identity & Positioning -->
     <!-- Eyebrow Pill -->
-    <rect x="56" y="38" width="332" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1"/>
+    <rect x="56" y="38" width="444" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1"/>
     <circle cx="74" cy="52" r="4" fill="#34D399" class="pulse-dot"/>
-    <text x="88" y="56" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="1.5" class="mono">DATA GOVERNANCE · DATA PLATFORM</text>
+    <text x="88" y="56" fill="#94A3B8" font-size="10.5" font-weight="600" letter-spacing="1.1" class="mono">SOFTWARE · DATA ENG · PLATFORM · GOVERNANCE · BI</text>
 
     <!-- Display Name -->
     <text x="56" y="118" fill="#F8FAFC" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Muhammad Ilham</text>
     <text x="56" y="162" fill="url(#accent-text)" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Siddiqqulhakim</text>
 
     <!-- Tagline -->
-    <text x="56" y="204" fill="#CBD5E1" font-size="15.5" font-weight="400" class="sans">Architecting governed, cloud-native data platforms —</text>
-    <text x="56" y="227" fill="#94A3B8" font-size="15.5" font-weight="400" class="sans">from scalable pipelines to metadata lineage &amp; data quality.</text>
+    <text x="56" y="204" fill="#CBD5E1" font-size="14.5" font-weight="500" class="sans">Software · Data Engineer · Data Platform · Governance · Data Analyst</text>
+    <text x="56" y="227" fill="#94A3B8" font-size="14.5" font-weight="400" class="sans">Building end-to-end apps, scalable pipelines, BI analytics &amp; governed data.</text>
 
     <!-- Core Capability Pills -->
     <g class="mono" font-size="11.5" font-weight="500">
-      <rect x="56" y="254" width="90" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
-      <text x="101" y="272" text-anchor="middle" fill="#7DD3FC">Snowflake</text>
+      <rect x="56" y="254" width="86" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="99" y="272" text-anchor="middle" fill="#7DD3FC">Snowflake</text>
 
-      <rect x="156" y="254" width="80" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
-      <text x="196" y="272" text-anchor="middle" fill="#A5B4FC">DataHub</text>
+      <rect x="150" y="254" width="76" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
+      <text x="188" y="272" text-anchor="middle" fill="#A5B4FC">DataHub</text>
 
-      <rect x="246" y="254" width="52" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
-      <text x="272" y="272" text-anchor="middle" fill="#7DD3FC">dbt</text>
+      <rect x="234" y="254" width="46" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="257" y="272" text-anchor="middle" fill="#7DD3FC">dbt</text>
 
-      <rect x="308" y="254" width="96" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
-      <text x="356" y="272" text-anchor="middle" fill="#A5B4FC">Kubernetes</text>
+      <rect x="288" y="254" width="92" height="28" rx="7" fill="#111C33" stroke="#2B2F63" stroke-width="1"/>
+      <text x="334" y="272" text-anchor="middle" fill="#A5B4FC">Kubernetes</text>
 
-      <rect x="414" y="254" width="102" height="28" rx="7" fill="#0F2323" stroke="#18473D" stroke-width="1"/>
-      <text x="465" y="272" text-anchor="middle" fill="#6EE7B7">Go · Python</text>
+      <rect x="388" y="254" width="78" height="28" rx="7" fill="#111C33" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="427" y="272" text-anchor="middle" fill="#7DD3FC">Power BI</text>
+
+      <rect x="474" y="254" width="96" height="28" rx="7" fill="#0F2323" stroke="#18473D" stroke-width="1"/>
+      <text x="522" y="272" text-anchor="middle" fill="#6EE7B7">Go · Python</text>
     </g>
 
     <!-- RIGHT SECTION: Enterprise Data Lineage & Governance Graph -->
@@ -176,7 +179,7 @@
     <!-- Bottom Telemetry Strip -->
     <line x1="720" y1="248" x2="1154" y2="248" stroke="#1E293B" stroke-width="1"/>
     <circle cx="740" cy="267" r="3.5" fill="#34D399" class="pulse-dot"/>
-    <text x="751" y="271" fill="#94A3B8" font-size="10.5" class="mono">Metadata Synced  ·  Col-Level Lineage  ·  K8s / Argo CD</text>
+    <text x="751" y="271" fill="#94A3B8" font-size="10.5" class="mono">Apps &amp; BI  ·  Col-Level Lineage  ·  K8s / Argo CD</text>
   </g>
 
   <!-- Crisp outer border -->
