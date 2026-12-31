@@ -1,0 +1,73 @@
+<svg width="560" height="214" viewBox="0 0 560 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="dbt Lineage Explorer">
+  <defs>
+    <linearGradient id="cbg-card-lineage-light" x1="0" y1="0" x2="560" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="top-card-lineage-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cclip-card-lineage-light"><rect x="1" y="1" width="558" height="212" rx="14"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse { animation: p 2s ease-in-out infinite; }
+      .bar-sweep { animation: bs 4.5s ease-in-out infinite; }
+      .dash { animation: dm 1.8s linear infinite; }
+      .scan { animation: scanY 2.8s ease-in-out infinite; }
+      .bar1 { animation: grow1 3.6s ease-in-out infinite; }
+      .bar2 { animation: grow2 3.6s ease-in-out infinite; }
+      .bar3 { animation: grow3 3.6s ease-in-out infinite; }
+      .row-hi1 { animation: hi 3.6s ease-in-out infinite 0s; }
+      .row-hi2 { animation: hi 3.6s ease-in-out infinite 1.2s; }
+      .row-hi3 { animation: hi 3.6s ease-in-out infinite 2.4s; }
+      .wave-line { stroke-dasharray: 120; animation: waveDraw 2.6s linear infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes bs { 0% { transform: translateX(-180px); } 100% { transform: translateX(580px); } }
+      @keyframes dm { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes scanY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(44px); } }
+      @keyframes grow1 { 0%, 100% { width: 52px; } 50% { width: 92px; } }
+      @keyframes grow2 { 0%, 100% { width: 78px; } 50% { width: 96px; } }
+      @keyframes grow3 { 0%, 100% { width: 64px; } 50% { width: 88px; } }
+      @keyframes hi { 0%, 100% { opacity: 0.25; } 30%, 55% { opacity: 1; } }
+      @keyframes waveDraw { from { stroke-dashoffset: 240; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cclip-card-lineage-light)">
+    <rect width="560" height="214" fill="url(#cbg-card-lineage-light)"/>
+    <!-- Animated top highlight bar -->
+    <rect x="0" y="0" width="180" height="2.5" fill="url(#top-card-lineage-light)" class="bar-sweep"/>
+
+    <!-- Left Text Area (x=24..395) -->
+    <circle cx="30" cy="34" r="4" fill="#4F46E5" class="pulse"/>
+    <text x="42" y="39" fill="#0F172A" font-size="18.5" font-weight="700" class="sans">dbt Lineage Explorer</text>
+    <text x="24" y="61" fill="#4F46E5" font-size="11.5" font-weight="600" class="mono">Local Table &amp; Column Lineage Graph</text>
+
+    <text x="24" y="96" fill="#334155" font-size="13" class="sans">Interactive dark-mode node explorer with column</text>
+    <text x="24" y="116" fill="#475569" font-size="13" class="sans">highlighting, schema metadata &amp; Ctrl+K search.</text>
+
+    <!-- Bottom Tech Tags -->
+    <rect x="24" y="172" width="59" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="53.4" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">Python</text><rect x="90" y="172" width="40" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="110.0" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">dbt</text><rect x="138" y="172" width="113" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="194.6" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">Column Lineage</text><rect x="259" y="172" width="40" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="279.0" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">SQL</text>
+
+    <!-- Right Mini Animated Visual Widget (x=408..540, y=24..148) -->
+    <rect x="408" y="22" width="130" height="126" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    
+    <text x="420" y="40" fill="#64748B" font-size="8.5" class="mono">COL LINEAGE</text>
+    <rect x="418" y="52" width="44" height="66" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="484" y="52" width="44" height="66" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="423" y="60" width="34" height="10" rx="2" fill="#0284C7" class="row-hi1"/>
+    <rect x="423" y="76" width="34" height="10" rx="2" fill="#4F46E5" class="row-hi2"/>
+    <rect x="423" y="92" width="34" height="10" rx="2" fill="#059669" class="row-hi3"/>
+    <rect x="489" y="60" width="34" height="10" rx="2" fill="#0284C7" class="row-hi1"/>
+    <rect x="489" y="76" width="34" height="10" rx="2" fill="#4F46E5" class="row-hi2"/>
+    <rect x="489" y="92" width="34" height="10" rx="2" fill="#059669" class="row-hi3"/>
+    <path d="M 462 65 L 484 65" stroke="#0284C7" stroke-width="1.5" class="row-hi1"/>
+    <path d="M 462 81 L 484 81" stroke="#4F46E5" stroke-width="1.5" class="row-hi2"/>
+    <path d="M 462 97 L 484 97" stroke="#059669" stroke-width="1.5" class="row-hi3"/>
+    <text x="420" y="138" fill="#0284C7" font-size="8.5" class="mono">● 100% Local</text>
+  </g>
+  <rect x="1" y="1" width="558" height="212" rx="14" stroke="#CBD5E1" stroke-width="1.1" fill="none"/>
+</svg>

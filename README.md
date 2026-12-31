@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Muhammad Ilham Siddiqqulhakim — Data Governance & Data Platform Engineer" src="./assets/header-dark.svg" width="100%">
+    <img alt="Muhammad Ilham Siddiqqulhakim — Software, Data, Platform, Governance & Analytics" src="./assets/header-dark.svg" width="100%">
   </picture>
 </div>
 
@@ -22,7 +22,9 @@
   <strong>Software Engineer</strong> · <strong>Data Engineer</strong> · <strong>Data Platform Engineer</strong> · <strong>Data Governance Engineer</strong> · <strong>Data Analyst</strong>
 </p>
 
-<br/>
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
 ### About
 
@@ -32,7 +34,17 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 
 <br/>
 
-### Core Domains
+### End-to-End Engineering Spectrum
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
+    <img alt="End-to-End Engineering Spectrum: Software, Data Engineering, Platform, Governance & Analytics" src="./assets/pipeline-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br/>
 
 | Domain | What I Architect & Deliver |
 | :--- | :--- |
@@ -41,68 +53,78 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 | **Data Analytics & BI** | Executive dashboards, self-service reporting, and analytical datamarts with **Power BI**, **Apache Superset**, **Looker Studio**, **Streamlit**, and advanced SQL/Python analysis. |
 | **Software Engineering & Automation** | Production web apps, APIs, internal tools, and workflow automation built with **Go**, **Python (FastAPI)**, **Laravel/PHP**, **React/TypeScript**, **PostgreSQL/MySQL/Redis**, **Hasura**, and **GitHub Actions CI/CD**. |
 
-<br/>
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
 ### Featured Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/siddiqqulhakim/LensaData">LensaData</a></h4>
-      <sub>Lightweight Enterprise Metadata Management &amp; Data Governance Platform</sub>
-      <br/><br/>
-      Single-DB open-source alternative to heavy metadata stacks — featuring Data Catalog, interactive table &amp; column lineage, DQ scoring, PII propagation, 2-step Steward → Owner approvals, and deep Snowflake + dbt integration.
-      <br/><br/>
-      <code>Go</code> <code>React 19</code> <code>Python</code> <code>ParadeDB</code> <code>Snowflake</code> <code>dbt</code>
+    <td width="50%">
+      <a href="https://github.com/siddiqqulhakim/LensaData">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-lensadata-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-lensadata-light.svg">
+          <img alt="LensaData" src="./assets/card-lensadata-dark.svg" width="100%">
+        </picture>
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/siddiqqulhakim/dbt-lineage-explorer">dbt Lineage Explorer</a></h4>
-      <sub>Local Interactive Table &amp; Column Lineage Visualizer for dbt</sub>
-      <br/><br/>
-      Privacy-first local web app that renders full dbt pipelines as an interactive dark-mode node graph — supporting column-level upstream/downstream highlighting, metadata inspection, and instant <code>Ctrl+K</code> search.
-      <br/><br/>
-      <code>Python</code> <code>dbt</code> <code>Lineage Graph</code> <code>SQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/siddiqqulhakim/dbt-dq-framework">dbt DQ Framework</a></h4>
-      <sub>Declarative Data Quality Engine &amp; Automated Scoring Package</sub>
-      <br/><br/>
-      Reusable dbt package turning YAML data quality rules into generic tests with an <code>on-run-end</code> collector that persists failing rows, historical trends, and rule-level quality scores directly to the warehouse.
-      <br/><br/>
-      <code>dbt</code> <code>SQL</code> <code>Data Quality</code> <code>Governance</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/siddiqqulhakim/dq-dbt-snowflake">Enterprise dbt + Snowflake Governance</a></h4>
-      <sub>Multi-Layer Bronze / Silver / Gold Architecture with Native Masking</sub>
-      <br/><br/>
-      Enterprise blueprint modeling Finance, HR, and Operations domains in Snowflake using layered dbt transformations, native object tagging, and dynamic data masking policies.
-      <br/><br/>
-      <code>Snowflake</code> <code>dbt</code> <code>Python</code> <code>Dynamic Masking</code>
+    <td width="50%">
+      <a href="https://github.com/siddiqqulhakim/dbt-lineage-explorer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-lineage-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-lineage-light.svg">
+          <img alt="dbt Lineage Explorer" src="./assets/card-lineage-dark.svg" width="100%">
+        </picture>
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/siddiqqulhakim/de-fds-stream-processing-kafka-flink">Real-Time Fraud Detection Stream</a></h4>
-      <sub>Event-Driven Stream Processing Architecture</sub>
-      <br/><br/>
-      End-to-end real-time fraud detection pipeline ingesting live transactions via FastAPI into Apache Kafka, running stateful stream rules in Apache Flink, and persisting alerts to PostgreSQL.
-      <br/><br/>
-      <code>Apache Kafka</code> <code>Apache Flink</code> <code>FastAPI</code> <code>PostgreSQL</code>
+    <td width="50%">
+      <a href="https://github.com/siddiqqulhakim/dbt-dq-framework">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dq-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-dq-light.svg">
+          <img alt="dbt DQ Framework" src="./assets/card-dq-dark.svg" width="100%">
+        </picture>
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/siddiqqulhakim/CareerOps-Clip">CareerOps-Clip</a></h4>
-      <sub>Privacy-First Local AI Job Triage Extension (Manifest V3)</sub>
-      <br/><br/>
-      Browser-native Chrome extension converting PDF CVs to Markdown and evaluating job postings across Indonesian &amp; global boards using BYO LLM API keys with zero intermediary servers.
-      <br/><br/>
-      <code>JavaScript</code> <code>Chrome MV3</code> <code>LLM</code> <code>Automation</code>
+    <td width="50%">
+      <a href="https://github.com/siddiqqulhakim/dq-dbt-snowflake">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-snowflake-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-snowflake-light.svg">
+          <img alt="Enterprise dbt + Snowflake Governance" src="./assets/card-snowflake-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/siddiqqulhakim/de-fds-stream-processing-kafka-flink">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fraud-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-fraud-light.svg">
+          <img alt="Real-Time Fraud Detection Stream" src="./assets/card-fraud-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/siddiqqulhakim/CareerOps-Clip">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-careerops-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-careerops-light.svg">
+          <img alt="CareerOps-Clip" src="./assets/card-careerops-dark.svg" width="100%">
+        </picture>
+      </a>
     </td>
   </tr>
 </table>
 
-<br/>
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
 ### Tech Stack
 
@@ -146,7 +168,9 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 ![Apache Superset](https://img.shields.io/badge/Apache%20Superset-0F172A?style=flat-square&logo=apachesuperset&logoColor=38BDF8)
 ![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&labelColor=1E293B)
 
-<br/>
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</div>
 
 ### Experience Snapshot
 
@@ -172,5 +196,9 @@ Currently serving as **Data Governance Engineer** at **PT Amman Mineral Nusa Ten
 <br/>
 
 <div align="center">
-  <sub>Open to collaborating on Software Engineering, Data Engineering, Data Platform, Data Governance, and Analytics projects.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img alt="Footer" src="./assets/footer-dark.svg" width="100%">
+  </picture>
 </div>

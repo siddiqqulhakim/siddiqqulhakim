@@ -1,0 +1,66 @@
+<svg width="560" height="214" viewBox="0 0 560 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Real-Time Fraud Stream">
+  <defs>
+    <linearGradient id="cbg-card-fraud-light" x1="0" y1="0" x2="560" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="top-card-fraud-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cclip-card-fraud-light"><rect x="1" y="1" width="558" height="212" rx="14"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse { animation: p 2s ease-in-out infinite; }
+      .bar-sweep { animation: bs 4.5s ease-in-out infinite; }
+      .dash { animation: dm 1.8s linear infinite; }
+      .scan { animation: scanY 2.8s ease-in-out infinite; }
+      .bar1 { animation: grow1 3.6s ease-in-out infinite; }
+      .bar2 { animation: grow2 3.6s ease-in-out infinite; }
+      .bar3 { animation: grow3 3.6s ease-in-out infinite; }
+      .row-hi1 { animation: hi 3.6s ease-in-out infinite 0s; }
+      .row-hi2 { animation: hi 3.6s ease-in-out infinite 1.2s; }
+      .row-hi3 { animation: hi 3.6s ease-in-out infinite 2.4s; }
+      .wave-line { stroke-dasharray: 120; animation: waveDraw 2.6s linear infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @keyframes bs { 0% { transform: translateX(-180px); } 100% { transform: translateX(580px); } }
+      @keyframes dm { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes scanY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(44px); } }
+      @keyframes grow1 { 0%, 100% { width: 52px; } 50% { width: 92px; } }
+      @keyframes grow2 { 0%, 100% { width: 78px; } 50% { width: 96px; } }
+      @keyframes grow3 { 0%, 100% { width: 64px; } 50% { width: 88px; } }
+      @keyframes hi { 0%, 100% { opacity: 0.25; } 30%, 55% { opacity: 1; } }
+      @keyframes waveDraw { from { stroke-dashoffset: 240; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cclip-card-fraud-light)">
+    <rect width="560" height="214" fill="url(#cbg-card-fraud-light)"/>
+    <!-- Animated top highlight bar -->
+    <rect x="0" y="0" width="180" height="2.5" fill="url(#top-card-fraud-light)" class="bar-sweep"/>
+
+    <!-- Left Text Area (x=24..395) -->
+    <circle cx="30" cy="34" r="4" fill="#E11D48" class="pulse"/>
+    <text x="42" y="39" fill="#0F172A" font-size="18.5" font-weight="700" class="sans">Real-Time Fraud Stream</text>
+    <text x="24" y="61" fill="#E11D48" font-size="11.5" font-weight="600" class="mono">Event-Driven Kafka &amp; Flink Pipeline</text>
+
+    <text x="24" y="96" fill="#334155" font-size="13" class="sans">Live transaction ingestion via FastAPI into Kafka,</text>
+    <text x="24" y="116" fill="#475569" font-size="13" class="sans">stateful Flink detection &amp; PostgreSQL alerting.</text>
+
+    <!-- Bottom Tech Tags -->
+    <rect x="24" y="172" width="52" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="50.0" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">Kafka</text><rect x="84" y="172" width="52" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="110.0" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">Flink</text><rect x="144" y="172" width="66" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="176.8" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">FastAPI</text><rect x="217" y="172" width="86" height="24" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="260.0" y="187.5" text-anchor="middle" fill="#334155" font-size="10.5" font-weight="600" class="mono">PostgreSQL</text>
+
+    <!-- Right Mini Animated Visual Widget (x=408..540, y=24..148) -->
+    <rect x="408" y="22" width="130" height="126" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    
+    <text x="420" y="40" fill="#64748B" font-size="8.5" class="mono">LIVE STREAM</text>
+    <circle cx="524" cy="37" r="3.5" fill="#E11D48" class="pulse"/>
+    <rect x="418" y="52" width="110" height="62" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <path d="M 424 88 L 444 88 L 452 68 L 460 102 L 468 78 L 476 88 L 494 88 L 502 64 L 510 98 L 518 88 L 524 88" stroke="#E11D48" stroke-width="2" fill="none" class="wave-line"/>
+    <circle r="3.5" fill="#D97706"><animateMotion dur="2s" repeatCount="indefinite" path="M 424 88 L 444 88 L 452 68 L 460 102 L 468 78 L 476 88 L 494 88 L 502 64 L 510 98 L 518 88 L 524 88"/></circle>
+    <text x="420" y="136" fill="#D97706" font-size="8.5" class="mono">Kafka → Flink → DB</text>
+  </g>
+  <rect x="1" y="1" width="558" height="212" rx="14" stroke="#CBD5E1" stroke-width="1.1" fill="none"/>
+</svg>
